@@ -96,7 +96,7 @@ export default function MahasiswaForm({
             value={form.nim}
             onChange={handleChange}
             placeholder="Contoh: 230101001"
-            className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+            className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-pink-500 focus:outline-none focus:ring-2 focus:ring-pink-500/20"
           />
         </div>
 
@@ -111,7 +111,7 @@ export default function MahasiswaForm({
             value={form.nama}
             onChange={handleChange}
             placeholder="Contoh: Budi Santoso"
-            className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+            className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-pink-500 focus:outline-none focus:ring-2 focus:ring-pink-500/20"
           />
         </div>
 
@@ -126,7 +126,7 @@ export default function MahasiswaForm({
             value={form.email}
             onChange={handleChange}
             placeholder="Contoh: budi@kampus.ac.id"
-            className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+            className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-pink-500 focus:outline-none focus:ring-2 focus:ring-pink-500/20"
           />
         </div>
 
@@ -144,7 +144,7 @@ export default function MahasiswaForm({
             value={form.program_studi}
             onChange={handleChange}
             placeholder="Contoh: Teknik Informatika"
-            className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+            className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-pink-500 focus:outline-none focus:ring-2 focus:ring-pink-500/20"
           />
         </div>
 
@@ -161,22 +161,22 @@ export default function MahasiswaForm({
             value={form.angkatan}
             onChange={handleChange}
             placeholder="Contoh: 2023"
-            className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+            className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-pink-500 focus:outline-none focus:ring-2 focus:ring-pink-500/20"
           />
         </div>
       </div>
 
-      <div className="flex items-center justify-end gap-3 border-t border-slate-200 pt-5">
+      <div className="flex items-center justify-end gap-3 border-t border-pink-100 pt-5">
         <Link
           to="/mahasiswa"
-          className="rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50"
+          className="rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-pink-50/50"
         >
           Batal
         </Link>
         <button
           type="submit"
           disabled={submitting}
-          className="rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-medium text-white transition hover:bg-blue-700 disabled:opacity-50"
+          className="rounded-lg bg-pink-600 px-5 py-2.5 text-sm font-medium text-white transition hover:bg-pink-700 disabled:opacity-50"
         >
           {submitting ? 'Menyimpan...' : submitLabel}
         </button>

@@ -6,9 +6,9 @@ export default function ProtectedRoute() {
 
   if (loading) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-slate-50">
+      <div className="flex min-h-screen items-center justify-center bg-pink-50/40">
         <div className="flex flex-col items-center gap-3">
-          <div className="h-9 w-9 animate-spin rounded-full border-4 border-blue-600 border-t-transparent" />
+          <div className="h-9 w-9 animate-spin rounded-full border-4 border-pink-600 border-t-transparent" />
           <p className="text-sm font-medium text-slate-600">Memverifikasi sesi...</p>
         </div>
       </div>

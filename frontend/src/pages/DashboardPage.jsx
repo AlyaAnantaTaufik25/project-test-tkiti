@@ -35,11 +35,11 @@ export default function DashboardPage() {
   return (
     <div className="space-y-6">
       {/* Welcome Banner */}
-      <div className="rounded-xl border border-blue-100 bg-gradient-to-r from-blue-600 to-blue-700 p-6 text-white shadow-sm">
+      <div className="rounded-xl border border-pink-200 bg-gradient-to-r from-pink-600 to-rose-500 p-6 text-white shadow-sm">
         <h2 className="text-xl font-bold sm:text-2xl">
           Selamat datang, {user?.name || 'Administrator'}!
         </h2>
-        <p className="mt-1 text-sm text-blue-100">
+        <p className="mt-1 text-sm text-pink-100">
           Kelola data mahasiswa dengan mudah melalui panel administrasi ini.
         </p>
       </div>
@@ -48,7 +48,7 @@ export default function DashboardPage() {
 
       {/* Stat Cards */}
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+        <div className="rounded-xl border border-pink-100 bg-white p-5 shadow-sm">
           <div className="flex items-center justify-between">
             <div>
               <p className="text-sm font-medium text-slate-500">Total Data Mahasiswa</p>
@@ -56,7 +56,7 @@ export default function DashboardPage() {
                 {loading ? '...' : totalMahasiswa}
               </p>
             </div>
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-blue-600">
+            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-pink-50 text-pink-600">
               <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path
                   strokeLinecap="round"
@@ -72,7 +72,7 @@ export default function DashboardPage() {
           </p>
         </div>
 
-        <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+        <div className="rounded-xl border border-pink-100 bg-white p-5 shadow-sm">
           <div className="flex items-center justify-between">
             <div>
               <p className="text-sm font-medium text-slate-500">Mahasiswa Terdaftar</p>
@@ -96,7 +96,7 @@ export default function DashboardPage() {
           </p>
         </div>
 
-        <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:col-span-2 lg:col-span-1">
+        <div className="rounded-xl border border-pink-100 bg-white p-5 shadow-sm sm:col-span-2 lg:col-span-1">
           <div className="flex items-center justify-between">
             <div>
               <p className="text-sm font-medium text-slate-500">Program Studi</p>
@@ -104,7 +104,7 @@ export default function DashboardPage() {
                 {loading ? '...' : totalProdi}
               </p>
             </div>
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600">
+            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-fuchsia-50 text-fuchsia-600">
               <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path
                   strokeLinecap="round"
@@ -128,7 +128,7 @@ export default function DashboardPage() {
       </div>
 
       {/* Quick Navigation Card */}
-      <div className="flex flex-col items-start justify-between gap-4 rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:flex-row sm:items-center">
+      <div className="flex flex-col items-start justify-between gap-4 rounded-xl border border-pink-100 bg-white p-6 shadow-sm sm:flex-row sm:items-center">
         <div>
           <h3 className="text-base font-semibold text-slate-900">
             Kelola Data Mahasiswa
@@ -140,13 +140,13 @@ export default function DashboardPage() {
         <div className="flex flex-wrap gap-3">
           <Link
             to="/mahasiswa/tambah"
-            className="rounded-lg border border-blue-600 bg-white px-4 py-2 text-sm font-medium text-blue-600 transition hover:bg-blue-50"
+            className="rounded-lg border border-pink-600 bg-white px-4 py-2 text-sm font-medium text-pink-600 transition hover:bg-pink-50"
           >
             + Tambah Mahasiswa
           </Link>
           <Link
             to="/mahasiswa"
-            className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-blue-700"
+            className="rounded-lg bg-pink-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-pink-700"
           >
             Buka Data Mahasiswa
           </Link>

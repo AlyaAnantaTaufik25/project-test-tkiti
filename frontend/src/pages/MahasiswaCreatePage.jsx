@@ -37,13 +37,13 @@ export default function MahasiswaCreatePage() {
         </div>
         <Link
           to="/mahasiswa"
-          className="text-sm font-medium text-blue-600 hover:text-blue-700"
+          className="text-sm font-medium text-pink-600 hover:text-pink-700"
         >
           &larr; Kembali
         </Link>
       </div>
 
-      <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+      <div className="rounded-xl border border-pink-100 bg-white p-6 shadow-sm">
         <MahasiswaForm
           onSubmit={handleCreate}
           submitting={submitting}

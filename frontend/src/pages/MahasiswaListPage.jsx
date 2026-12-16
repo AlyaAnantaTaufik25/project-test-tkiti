@@ -73,7 +73,7 @@ export default function MahasiswaListPage() {
 
         <Link
           to="/mahasiswa/tambah"
-          className="inline-flex items-center justify-center gap-2 rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-medium text-white shadow-sm transition hover:bg-blue-700"
+          className="inline-flex items-center justify-center gap-2 rounded-lg bg-pink-600 px-4 py-2.5 text-sm font-medium text-white shadow-sm transition hover:bg-pink-700"
         >
           <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path
@@ -93,7 +93,7 @@ export default function MahasiswaListPage() {
       {error && <Alert type="error" message={error} onClose={() => setError('')} />}
 
       {/* Search Bar */}
-      <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
+      <div className="rounded-xl border border-pink-100 bg-white p-4 shadow-sm">
         <form onSubmit={handleSearchSubmit} className="flex flex-col gap-3 sm:flex-row">
           <div className="relative flex-1">
             <input
@@ -101,13 +101,13 @@ export default function MahasiswaListPage() {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Cari berdasarkan NIM atau nama mahasiswa..."
-              className="w-full rounded-lg border border-slate-300 py-2 pl-3.5 pr-10 text-sm text-slate-900 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+              className="w-full rounded-lg border border-slate-300 py-2 pl-3.5 pr-10 text-sm text-slate-900 focus:border-pink-500 focus:outline-none focus:ring-2 focus:ring-pink-500/20"
             />
           </div>
           <div className="flex gap-2">
             <button
               type="submit"
-              className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-blue-700"
+              className="rounded-lg bg-pink-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-pink-700"
             >
               Cari
             </button>
@@ -125,10 +125,10 @@ export default function MahasiswaListPage() {
       </div>
 
       {/* Table */}
-      <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+      <div className="overflow-hidden rounded-xl border border-pink-100 bg-white shadow-sm">
         <div className="overflow-x-auto">
-          <table className="min-w-full divide-y divide-slate-200 text-left text-sm">
-            <thead className="bg-slate-50 text-xs font-semibold uppercase tracking-wider text-slate-600">
+          <table className="min-w-full divide-y divide-pink-100 text-left text-sm">
+            <thead className="bg-pink-50/70 text-xs font-semibold uppercase tracking-wider text-pink-900">
               <tr>
                 <th className="px-4 py-3.5">No</th>
                 <th className="px-4 py-3.5">NIM</th>
@@ -139,12 +139,12 @@ export default function MahasiswaListPage() {
                 <th className="px-4 py-3.5 text-right">Aksi</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-200 bg-white">
+            <tbody className="divide-y divide-pink-100 bg-white">
               {loading ? (
                 <tr>
                   <td colSpan="7" className="px-4 py-10 text-center text-slate-500">
                     <div className="inline-flex items-center gap-2">
-                      <div className="h-5 w-5 animate-spin rounded-full border-2 border-blue-600 border-t-transparent" />
+                      <div className="h-5 w-5 animate-spin rounded-full border-2 border-pink-600 border-t-transparent" />
                       <span>Memuat data mahasiswa...</span>
                     </div>
                   </td>
@@ -159,7 +159,7 @@ export default function MahasiswaListPage() {
                 </tr>
               ) : (
                 mahasiswa.map((item, index) => (
-                  <tr key={item.id} className="hover:bg-slate-50/80 transition">
+                  <tr key={item.id} className="hover:bg-pink-50/40 transition">
                     <td className="px-4 py-3.5 text-slate-500">{index + 1}</td>
                     <td className="px-4 py-3.5 font-medium text-slate-900">{item.nim}</td>
                     <td className="px-4 py-3.5 text-slate-800">{item.nama}</td>

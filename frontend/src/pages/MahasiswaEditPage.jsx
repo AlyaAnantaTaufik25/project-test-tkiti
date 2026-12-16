@@ -62,16 +62,16 @@ export default function MahasiswaEditPage() {
         </div>
         <Link
           to="/mahasiswa"
-          className="text-sm font-medium text-blue-600 hover:text-blue-700"
+          className="text-sm font-medium text-pink-600 hover:text-pink-700"
         >
           &larr; Kembali
         </Link>
       </div>
 
-      <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+      <div className="rounded-xl border border-pink-100 bg-white p-6 shadow-sm">
         {loading ? (
           <div className="flex items-center justify-center py-10 text-slate-500">
-            <div className="h-5 w-5 animate-spin rounded-full border-2 border-blue-600 border-t-transparent mr-2" />
+            <div className="h-5 w-5 animate-spin rounded-full border-2 border-pink-600 border-t-transparent mr-2" />
             <span>Memuat data mahasiswa...</span>
           </div>
         ) : loadError ? (

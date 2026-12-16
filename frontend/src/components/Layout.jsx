@@ -15,12 +15,12 @@ export default function Layout() {
   const navLinkClass = ({ isActive }) =>
     `flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium transition ${
       isActive
-        ? 'bg-blue-600 text-white shadow-sm'
-        : 'text-slate-700 hover:bg-blue-50 hover:text-blue-700'
+        ? 'bg-pink-600 text-white shadow-sm'
+        : 'text-slate-700 hover:bg-pink-50 hover:text-pink-700'
     }`;
 
   return (
-    <div className="flex min-h-screen bg-slate-50">
+    <div className="flex min-h-screen bg-pink-50/40">
       {/* Mobile overlay */}
       {sidebarOpen && (
         <div
@@ -31,12 +31,12 @@ export default function Layout() {
 
       {/* Sidebar */}
       <aside
-        className={`fixed inset-y-0 left-0 z-40 flex w-64 flex-col border-r border-slate-200 bg-white transition-transform duration-200 lg:static lg:translate-x-0 ${
+        className={`fixed inset-y-0 left-0 z-40 flex w-64 flex-col border-r border-pink-100 bg-white transition-transform duration-200 lg:static lg:translate-x-0 ${
           sidebarOpen ? 'translate-x-0' : '-translate-x-full'
         }`}
       >
-        <div className="flex h-16 items-center gap-3 border-b border-slate-200 px-5">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-blue-600 text-white font-bold">
+        <div className="flex h-16 items-center gap-3 border-b border-pink-100 px-5">
+          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-pink-600 text-white font-bold">
             SM
           </div>
           <div>
@@ -79,7 +79,7 @@ export default function Layout() {
           </NavLink>
         </nav>
 
-        <div className="border-t border-slate-200 p-4">
+        <div className="border-t border-pink-100 p-4">
           <button
             type="button"
             onClick={handleLogout}
@@ -101,12 +101,12 @@ export default function Layout() {
       {/* Main Content */}
       <div className="flex flex-1 flex-col min-w-0">
         {/* Topbar */}
-        <header className="flex h-16 items-center justify-between border-b border-slate-200 bg-white px-4 sm:px-6">
+        <header className="flex h-16 items-center justify-between border-b border-pink-100 bg-white px-4 sm:px-6">
           <div className="flex items-center gap-3">
             <button
               type="button"
               onClick={() => setSidebarOpen(true)}
-              className="rounded-lg p-2 text-slate-600 hover:bg-slate-100 lg:hidden"
+              className="rounded-lg p-2 text-slate-600 hover:bg-pink-50 lg:hidden"
               aria-label="Buka menu"
             >
               <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -125,7 +125,7 @@ export default function Layout() {
 
           <div className="flex items-center gap-4">
             <div className="flex items-center gap-2.5">
-              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-100 text-sm font-semibold text-blue-700">
+              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-pink-100 text-sm font-semibold text-pink-700">
                 {user?.name?.charAt(0)?.toUpperCase() || 'A'}
               </div>
               <div className="hidden sm:block text-right">
@@ -139,7 +139,7 @@ export default function Layout() {
             <button
               type="button"
               onClick={handleLogout}
-              className="hidden sm:inline-flex items-center gap-1.5 rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-medium text-slate-700 transition hover:bg-red-50 hover:text-red-700"
+              className="hidden sm:inline-flex items-center gap-1.5 rounded-lg bg-pink-50 px-3 py-1.5 text-xs font-medium text-pink-700 transition hover:bg-red-50 hover:text-red-700"
             >
               Logout
             </button>
